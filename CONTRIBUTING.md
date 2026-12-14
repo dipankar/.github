@@ -84,7 +84,7 @@ If you'd like mentoring while you contribute, see the [Open Source Mentorship Pr
 
 ## Security
 
-Please don't report security problems in a public issue or discussion. If the repository has a SECURITY.md, follow it. Otherwise, open a Q&A discussion asking for a private contact, without any details of the problem.
+Please do **not** report security vulnerabilities in public issues or discussions. Use private vulnerability reporting instead: open the repository's **Security** tab and choose **Report a vulnerability**. Only the maintainers can see the report, and we will work with you on a fix and a coordinated disclosure.
 
 ## Code of conduct
 
